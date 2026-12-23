@@ -1,0 +1,215 @@
+{
+    "v": 2,
+    "difficulty": "normal",
+    "zone": "barnacle",
+    "x": 580,
+    "y": 246,
+    "act": 2,
+    "mission": 0,
+    "pro": 3,
+    "crates": 3,
+    "hp": 60,
+    "wrath": 100,
+    "scrap": 566,
+    "lvl": 7,
+    "xp": 196,
+    "pts": 1,
+    "stats": {
+        "health": 1,
+        "strength": 1,
+        "stamina": 2,
+        "agility": 0,
+        "intelligence": 1
+    },
+    "inv": {
+        "bandage": 3,
+        "stim": 0,
+        "medkit": 0,
+        "ammo": 43
+    },
+    "mag": {
+        "pistol": 10,
+        "rifle": 30
+    },
+    "walk": false,
+    "weapon": "pistol",
+    "owned": {
+        "blade": true,
+        "pistol": true,
+        "rifle": true
+    },
+    "mods": {
+        "scope": true,
+        "bounce": true,
+        "hook": true
+    },
+    "on": {
+        "gun": "bounce",
+        "blade": "hook",
+        "laser": null
+    },
+    "armor": "clothes",
+    "armors": {
+        "clothes": true
+    },
+    "cracked": false,
+    "disguise": false,
+    "abilities": [
+        "stillness"
+    ],
+    "ability": 0,
+    "legend": {
+        "cloak": 1
+    },
+    "off": {
+        "cloak": false
+    },
+    "ach": {
+        "Ghost": 1
+    },
+    "flags": {
+        "spared": false,
+        "notes": false,
+        "finaleWrath": false,
+        "wrathUses": 4,
+        "bisected": false,
+        "ending": null,
+        "taxPaid": false
+    },
+    "n": {
+        "deflect": 0,
+        "kills": {
+            "gun": 42,
+            "blade": 61
+        },
+        "silent": 25,
+        "sharp": 0,
+        "coldStreak": 0,
+        "waves": 0,
+        "ghost": 0
+    },
+    "entered": {
+        "docks:0": 1,
+        "barnacle:0": 1,
+        "barnacle:2": 1,
+        "undertow:6": 1,
+        "undertow:4": 1,
+        "undertow:9": 1,
+        "undertow:5": 1
+    },
+    "talked": {
+        "Nelia Quinto": 1,
+        "Clarissa Ocampo": 1,
+        "Ramonito 'Mon' Pangilinan": 1,
+        "Lorna Dizon": 1
+    },
+    "seen": {
+        "B-241": 1,
+        "B-242": 1,
+        "B-243": 1,
+        "B-244": 1,
+        "B-245": 1,
+        "B-246": 1,
+        "B-247": 1,
+        "B-248": 1,
+        "B-249": 1,
+        "B-250": 1,
+        "B-251": 1,
+        "B-252": 1,
+        "B-253": 1,
+        "B-254": 1,
+        "B-255": 1,
+        "B-256": 1,
+        "B-346": 1,
+        "B-001": 1,
+        "B-004": 1,
+        "B-010": 1,
+        "B-013": 1,
+        "B-016": 1,
+        "B-019": 1,
+        "B-002": 1,
+        "B-007": 1,
+        "B-005": 1,
+        "B-006": 1,
+        "B-008": 1,
+        "B-011": 1,
+        "B-014": 1,
+        "B-017": 1,
+        "B-023": 1,
+        "B-009": 1,
+        "B-015": 1,
+        "B-018": 1,
+        "B-021": 1,
+        "B-022": 1,
+        "B-024": 1,
+        "B-025": 1,
+        "B-026": 1,
+        "B-027": 1,
+        "B-028": 1,
+        "B-352": 1,
+        "B-029": 1,
+        "B-030": 1,
+        "B-031": 1,
+        "B-032": 1,
+        "B-038": 1,
+        "B-337": 1,
+        "B-037": 1,
+        "B-039": 1,
+        "B-258": 1,
+        "B-259": 1,
+        "B-260": 1,
+        "B-261": 1,
+        "B-262": 1,
+        "B-263": 1,
+        "B-264": 1,
+        "B-265": 1,
+        "B-266": 1,
+        "B-267": 1,
+        "B-268": 1,
+        "B-269": 1,
+        "B-270": 1,
+        "B-271": 1,
+        "B-272": 1,
+        "B-347": 1
+    },
+    "looted": {
+        "docks:0": 1,
+        "barnacle:2": 1,
+        "undertow:9": 1
+    },
+    "relics": {
+        "docks": 1,
+        "undertow": 1
+    },
+    "dead": {
+        "B-346": 1,
+        "B-352": 1,
+        "B-337": 1
+    },
+    "visited": {
+        "docks": true,
+        "barnacle": true,
+        "undertow": true,
+        "soot": true
+    },
+    "scenes": {
+        "act1": 1
+    },
+    "actLog": [
+        {
+            "alerts": 1,
+            "downs": 0
+        },
+        {
+            "alerts": 65,
+            "downs": 2
+        },
+        {
+            "alerts": 11,
+            "downs": 0
+        }
+    ],
+    "checkpoint": null,
+    "slot": "slot_v2",
+    "savedAt": "2026-12-23T10:55:03+01:00"
+}
